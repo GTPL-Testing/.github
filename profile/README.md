@@ -112,7 +112,7 @@ The team stands behind **22 sponsors and partners** who fund our hardware, suppl
 
 ## Where members go
 
-GTPL members have taken their propulsion, controls, avionics, and test experience to internships and full-time roles at 30+ companies and agencies, including **NASA**, **JPL**, **SpaceX**, **Blue Origin**, **Anduril**, **Northrop Grumman**, **Lockheed Martin**, **L3Harris**, **GE Aerospace**, **The Aerospace Corporation**, **Air Force Research Laboratory**, **Tesla**, and **Taiwan Space Agency**.
+<img src="assets/members.webp" width="100%" alt="Where were GTPL members this summer: Northrop Grumman, Amazon, NSF, Taiwan Space Agency, GE Aerospace, Blue Origin, Siemens, BlackRock, Ramp, Piper, GM, Anduril, Swagelok, L3Harris, Panasonic, TSMC, Department of War, Parker Aerospace, JPL, NASA, Walt Disney World, Vodafone, The Aerospace Corporation, Boeing, Coca-Cola, and Delta">
 
 ## Get involved
 
