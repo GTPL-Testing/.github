@@ -31,36 +31,36 @@ Propulsive Landers @ Georgia Tech (GTPL) is a student-led team at the Georgia In
 <table>
 <tr>
 <td width="50%" valign="top">
-<p align="center"><a href="https://github.com/Propulsive-Landers-GT/Propulsion"><img src="assets/monarch/engine.webp" width="70%" alt="A hotfire of the 1000 N hybrid engine on the test stand"></a></p>
+<p align="center"><a href="https://github.com/Propulsive-Landers-GT/lander/tree/main/vehicles/monarch/propulsion"><img src="assets/monarch/engine.webp" width="70%" alt="A hotfire of the 1000 N hybrid engine on the test stand"></a></p>
 <b>1000 N hybrid engine</b><br>
 Nitrous oxide and paraffin-ABS, sized for the thrust, margin, and repeatability that hover and hop need.
 </td>
 <td width="50%" valign="top">
-<p align="center"><a href="https://github.com/Propulsive-Landers-GT/Propulsion"><img src="assets/monarch/throttle.webp" width="70%" alt="Members plumbing the feed system and valves on the test stand"></a></p>
+<p align="center"><a href="https://github.com/Propulsive-Landers-GT/lander/tree/main/vehicles/monarch/propulsion"><img src="assets/monarch/throttle.webp" width="70%" alt="Members plumbing the feed system and valves on the test stand"></a></p>
 <b>Main throttle valve</b><br>
 A servo-actuated nitrous valve under closed-loop control on chamber pressure, so the engine follows the throttle the flight profile asks for.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p align="center"><a href="https://github.com/Propulsive-Landers-GT/monoprop-electronics"><img src="assets/monarch/avionics.webp" width="70%" alt="Avionics and test-stand electronics on the bench"></a></p>
+<p align="center"><a href="https://github.com/Propulsive-Landers-GT/lander/tree/main/vehicles/monoprop/electronics"><img src="assets/monarch/avionics.webp" width="70%" alt="Avionics and test-stand electronics on the bench"></a></p>
 <b>In-house avionics</b><br>
 Custom PCBs for sensing, telemetry, and the data backbone that every test is checked against.
 </td>
 <td width="50%" valign="top">
-<p align="center"><a href="https://github.com/Propulsive-Landers-GT/lossless-navigation-paper"><img src="assets/monarch/guidance.webp" width="70%" alt="Figure: touchdown speed against lateral error for 40 simulated descents; the team's landing algorithm lands within 0.2 cm median"></a></p>
+<p align="center"><a href="https://github.com/Propulsive-Landers-GT/aiaa-research/tree/main/lossless-navigation"><img src="assets/monarch/guidance.webp" width="70%" alt="Figure: touchdown speed against lateral error for 40 simulated descents; the team's landing algorithm lands within 0.2 cm median"></a></p>
 <b>Powered-descent guidance</b><br>
 Convex trajectory optimization that turns a hard nonlinear landing problem into one the vehicle can solve fast enough to fly.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p align="center"><a href="https://github.com/Propulsive-Landers-GT/ground-system"><img src="assets/monarch/control.webp" width="70%" alt="Screenshot of the ground station flight view: the lander climbing toward hover with its trajectory, margins, and commands"></a></p>
+<p align="center"><a href="https://github.com/Propulsive-Landers-GT/lander/tree/main/ground"><img src="assets/monarch/control.webp" width="70%" alt="Screenshot of the ground station flight view: the lander climbing toward hover with its trajectory, margins, and commands"></a></p>
 <b>Model predictive control</b><br>
 A receding-horizon controller that tracks a safe landing path within thrust limits and vehicle constraints.
 </td>
 <td width="50%" valign="top">
-<p align="center"><a href="https://github.com/Propulsive-Landers-GT/control"><img src="assets/monarch/rcs.webp" width="70%" alt="CAD render of the Monarch lander"></a></p>
+<p align="center"><a href="https://github.com/Propulsive-Landers-GT/lander/tree/main/gnc/control"><img src="assets/monarch/rcs.webp" width="70%" alt="CAD render of the Monarch lander"></a></p>
 <b>Reaction control</b><br>
 Cold gas thrusters for roll, while thrust vectoring handles pitch and yaw.
 </td>
@@ -73,12 +73,10 @@ Beyond the lander, we fly a **monoprop UAV** with counter-rotating propellers as
 
 | Area | Repositories |
 |---|---|
-| **Guidance, navigation, and control** | [`guidance`](https://github.com/Propulsive-Landers-GT/guidance) · [`navigation`](https://github.com/Propulsive-Landers-GT/navigation) · [`control`](https://github.com/Propulsive-Landers-GT/control) · [`simulations`](https://github.com/Propulsive-Landers-GT/simulations) |
-| **Monoprop UAV** | [`monoprop-flight-software`](https://github.com/Propulsive-Landers-GT/monoprop-flight-software) · [`monoprop-firmware`](https://github.com/Propulsive-Landers-GT/monoprop-firmware) · [`monoprop-electronics`](https://github.com/Propulsive-Landers-GT/monoprop-electronics) |
-| **Ground systems** | [`ground-system`](https://github.com/Propulsive-Landers-GT/ground-system) · [`ground-station`](https://github.com/Propulsive-Landers-GT/ground-station) |
-| **Propulsion and testing** | [`Propulsion`](https://github.com/Propulsive-Landers-GT/Propulsion) · [`Testing`](https://github.com/Propulsive-Landers-GT/Testing) |
-| **Research** | [`lossless-navigation-paper`](https://github.com/Propulsive-Landers-GT/lossless-navigation-paper) |
-| **Team** | [`wiki`](https://github.com/Propulsive-Landers-GT/wiki) · [`training`](https://github.com/Propulsive-Landers-GT/training) · [`PropulsiveLandersGitTutorial`](https://github.com/Propulsive-Landers-GT/PropulsiveLandersGitTutorial) · [`pl-website`](https://github.com/Propulsive-Landers-GT/pl-website) |
+| **Flight software, GNC and sim** | [`lander`](https://github.com/Propulsive-Landers-GT/lander): one repository, with [`vehicles/`](https://github.com/Propulsive-Landers-GT/lander/tree/main/vehicles) (Monarch, monoprop, Dragonfly), [`gnc/`](https://github.com/Propulsive-Landers-GT/lander/tree/main/gnc), [`sim/`](https://github.com/Propulsive-Landers-GT/lander/tree/main/sim) and [`ground/`](https://github.com/Propulsive-Landers-GT/lander/tree/main/ground) |
+| **Propulsion and testing** | [`propulsion`](https://github.com/Propulsive-Landers-GT/lander/tree/main/vehicles/monarch/propulsion) (in lander) · [`Testing`](https://github.com/Propulsive-Landers-GT/Testing) |
+| **Research** | [`aiaa-research`](https://github.com/Propulsive-Landers-GT/aiaa-research) |
+| **Team** | [`wiki`](https://github.com/Propulsive-Landers-GT/wiki) · [`pl-website`](https://github.com/Propulsive-Landers-GT/pl-website) |
 
 The GNC libraries are vehicle-agnostic, so any GTPL vehicle can reuse them; the `monoprop-` repos wire them into a specific vehicle.
 
@@ -122,6 +120,6 @@ We're always looking for Georgia Tech students, sponsors, and donors.
 <a href="https://gtpropulsivelanders.org/assets/files/sponsorship_package.pdf"><img src="https://img.shields.io/badge/Sponsorship_package-003057?style=for-the-badge" alt="Sponsorship package (PDF)"></a>
 <a href="https://gofund.me/0b95802f7"><img src="https://img.shields.io/badge/Donate-00B964?style=for-the-badge&logo=gofundme&logoColor=white" alt="Donate on GoFundMe"></a>
 
-New members can start with the [wiki](https://github.com/Propulsive-Landers-GT/wiki) and the [Git tutorial](https://github.com/Propulsive-Landers-GT/PropulsiveLandersGitTutorial).
+New members can start with the [wiki](https://github.com/Propulsive-Landers-GT/wiki) and the [lander README](https://github.com/Propulsive-Landers-GT/lander#readme).
 
 <div align="right"><sub>Photos are from <a href="https://gtpropulsivelanders.org/">gtpropulsivelanders.org</a>.</sub></div>
