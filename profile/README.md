@@ -55,12 +55,12 @@ Convex trajectory optimization that turns a hard nonlinear landing problem into 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p align="center"><a href="https://github.com/Propulsive-Landers-GT/lander/tree/main/ground"><img src="assets/monarch/control.webp" width="70%" alt="Screenshot of the ground station flight view: the lander climbing toward hover with its trajectory, margins, and commands"></a></p>
+<p align="center"><a href="https://github.com/Propulsive-Landers-GT/lander/tree/main/gnc/control"><img src="assets/monarch/control.webp" width="70%" alt="Screenshot of the ground station flight view: the lander climbing toward hover with its trajectory, margins, and commands"></a></p>
 <b>Model predictive control</b><br>
 A receding-horizon controller that tracks a safe landing path within thrust limits and vehicle constraints.
 </td>
 <td width="50%" valign="top">
-<p align="center"><a href="https://github.com/Propulsive-Landers-GT/lander/tree/main/gnc/control"><img src="assets/monarch/rcs.webp" width="70%" alt="CAD render of the Monarch lander"></a></p>
+<p align="center"><a href="https://github.com/Propulsive-Landers-GT/lander/tree/main/vehicles/monarch"><img src="assets/monarch/rcs.webp" width="70%" alt="CAD render of the Monarch lander"></a></p>
 <b>Reaction control</b><br>
 Cold gas thrusters for roll, while thrust vectoring handles pitch and yaw.
 </td>
@@ -78,7 +78,7 @@ Beyond the lander, we fly a **monoprop UAV** with counter-rotating propellers as
 | **Research** | [`aiaa-research`](https://github.com/Propulsive-Landers-GT/aiaa-research) |
 | **Team** | [`wiki`](https://github.com/Propulsive-Landers-GT/wiki) · [`pl-website`](https://github.com/Propulsive-Landers-GT/pl-website) |
 
-The GNC libraries are vehicle-agnostic, so any GTPL vehicle can reuse them; the `monoprop-` repos wire them into a specific vehicle.
+The GNC libraries are vehicle-agnostic, so any GTPL vehicle can reuse them; the folders under `vehicles/` wire them into a specific vehicle.
 
 ## Publications
 
